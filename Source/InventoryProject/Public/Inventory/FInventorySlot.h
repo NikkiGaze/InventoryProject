@@ -16,4 +16,9 @@ struct FInventorySlot
 	
 	UPROPERTY(EditAnywhere, BlueprintReadWrite)
 	int32 Quantity;
+
+	bool operator==(const FInventorySlot &Other) const
+	{
+		return Item == Other.Item;
+	}
 };

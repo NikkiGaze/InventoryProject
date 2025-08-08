@@ -6,19 +6,20 @@
 #include "UObject/Object.h"
 #include "ItemBehaviour.generated.h"
 
+class UItemDataAsset;
 class AInventoryProjectCharacter;
 /**
  * 
  */
-UCLASS()
+UCLASS(Blueprintable)
 class INVENTORYPROJECT_API UItemBehaviour : public UObject
 {
 	GENERATED_BODY()
 
 public:
 	UFUNCTION(BlueprintNativeEvent, BlueprintCallable)
-	void Use(AInventoryProjectCharacter *Character);
+	void Use(AInventoryProjectCharacter *Character, UItemDataAsset *Item);
 
 	UFUNCTION(BlueprintNativeEvent, BlueprintCallable)
-	void Equip(AInventoryProjectCharacter *Character);
+	void Equip(AInventoryProjectCharacter *Character, UItemDataAsset *Item);
 };

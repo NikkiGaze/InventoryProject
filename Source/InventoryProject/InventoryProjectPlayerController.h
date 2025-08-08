@@ -20,7 +20,10 @@ class AInventoryProjectPlayerController : public APlayerController
 {
 	GENERATED_BODY()
 
-
+public:
+	UPROPERTY(EditAnywhere, BlueprintReadOnly)
+	int BonusCount = 0;
+	
 protected:
 	/** Input Mapping Contexts */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category ="Input", meta = (AllowPrivateAccess = "true"))

@@ -36,5 +36,6 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite)
 	FText Description;
 
+	UPROPERTY(EditAnywhere, BlueprintReadWrite)
 	TSubclassOf<UItemBehaviour> ItemBehaviour;
 };

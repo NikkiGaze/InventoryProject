@@ -19,7 +19,16 @@ public:
 	
 	UFUNCTION(BlueprintCallable)
 	void TakeItem(UItemDataAsset *Item, int Quantity);
+	
+	UFUNCTION(BlueprintCallable)
+    void Equip(UItemDataAsset *Item);
 
+	UFUNCTION(BlueprintCallable)
+	void Use(UItemDataAsset *Item);
+
+	UFUNCTION(BlueprintCallable)
+	void Drop(UItemDataAsset *Item);
+	
 protected:
 	// Called when the game starts
 	virtual void BeginPlay() override;
@@ -32,5 +41,7 @@ protected:
 	
 	UPROPERTY(EditAnywhere, BlueprintReadWrite)
 	FInventorySlot GrenadeSlot;
-	
+
+private:
+	void RemoveInventorySlot(UItemDataAsset *Item, bool RemoveAll = false);
 };

@@ -3,10 +3,10 @@
 
 #include "Inventory/ItemBehaviour.h"
 
-void UItemBehaviour::Use_Implementation(AInventoryProjectCharacter *Character)
+void UItemBehaviour::Use_Implementation(AInventoryProjectCharacter *Character, UItemDataAsset *Item)
 {
 }
 
-void UItemBehaviour::Equip_Implementation(AInventoryProjectCharacter *Character)
+void UItemBehaviour::Equip_Implementation(AInventoryProjectCharacter *Character, UItemDataAsset *Item)
 {
 }
